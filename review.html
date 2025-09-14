@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reviews - Bharti Eye Foundation</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #fff;
+      color: #20587a;
+    }
+    .reviews-section {
+      max-width: 1400px;
+      margin: 40px auto;
+      padding: 0 20px;
+      text-align: center;
+    }
+    .reviews-header {
+      font-size: 2rem;
+      margin-bottom: 10px;
+      color: #222;
+      font-weight: bold;
+    }
+    .reviews-rating {
+      font-size: 1.7rem;
+      color: #222;
+      margin-bottom: 20px;
+    }
+    .reviews-rating .stars {
+      color: #1976d2;
+      font-size: 2rem;
+      vertical-align: middle;
+      margin: 0 8px;
+    }
+    .reviews-rating .google-link {
+      color: #1976d2;
+      text-decoration: none;
+      font-size: 1rem;
+      margin-left: 10px;
+    }
+    .reviews-slider-container {
+      position: relative;
+      overflow: hidden;
+      width: 100%;
+      margin: 0 auto 30px auto;
+      height: 180px;
+    }
+    .reviews-slider {
+      display: flex;
+      width: max-content;
+      animation: scrollReviews 18s linear infinite;
+      gap: 60px;
+    }
+    @keyframes scrollReviews {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+    }
+    .review-card {
+      background: #fff;
+      border-radius: 8px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.07);
+      width: 260px;
+      min-width: 260px;
+      height: 150px;
+      padding: 18px 16px;
+      text-align: left;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .review-author {
+      font-weight: bold;
+      color: #222;
+      margin-bottom: 4px;
+    }
+    .review-stars {
+      color: #fbc02d;
+      font-size: 1.1rem;
+      margin-bottom: 4px;
+    }
+    .review-date {
+      font-size: 0.9rem;
+      color: #888;
+      margin-bottom: 8px;
+    }
+    .review-text {
+      font-size: 1rem;
+      color: #20587a;
+    }
+    .appointment-btn {
+      background: #ffcc00;
+      color: #222;
+      font-weight: bold;
+      border: none;
+      border-radius: 5px;
+      padding: 10px 24px;
+      font-size: 1rem;
+      cursor: pointer;
+      margin-top: 18px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.07);
+    }
+    @media(max-width: 900px) {
+      .reviews-slider-container {
+        height: 220px;
+      }
+      .review-card {
+        width: 220px;
+        min-width: 220px;
+        height: 180px;
+      }
+      .reviews-slider {
+        gap: 30px;
+      }
+    }
+    @media(max-width: 600px) {
+      .reviews-slider-container {
+        height: 260px;
+      }
+      .review-card {
+        width: 180px;
+        min-width: 180px;
+        height: 220px;
+      }
+      .reviews-slider {
+        gap: 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="reviews-section">
+    <div class="reviews-header">4.7
+      <span class="stars">
+        &#9733; &#9733; &#9733; &#9733; &#9733; &#9734;
+      </span>
+      <a href="#" class="google-link">817 Google Reviews</a>
+    </div>
+    <div class="reviews-slider-container">
+      <div class="reviews-slider">
+        <div class="review-card">
+          <div class="review-author">Bhuwan Chand</div>
+          <div class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <div class="review-date">4 days ago</div>
+          <div class="review-text">Excellent services very nice staff</div>
+        </div>
+        <div class="review-card">
+          <div class="review-author">Madhusudan Singh Dhami</div>
+          <div class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <div class="review-date">2 months ago</div>
+          <div class="review-text">Excellent services and fully satisfied..</div>
+        </div>
+        <div class="review-card">
+          <div class="review-author">Avni Singh</div>
+          <div class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <div class="review-date">2 months ago</div>
+          <div class="review-text">My experience was really good at bharti eye foundation. The staff in here is very polite and humble. And my eye surgery is 100% successful.</div>
+        </div>
+        <div class="review-card">
+          <div class="review-author">Mansi</div>
+          <div class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <div class="review-date">4 months ago</div>
+          <div class="review-text">Best eye hospital and the Surgery process was fast and painless. Staff is always ready to help the patient . Overall had a great experience. Highly recommended for eye related problems and surgeries.</div>
+        </div>
+        <div class="review-card">
+          <div class="review-author">Rock Joy</div>
+          <div class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <div class="review-date">4 months ago</div>
+          <div class="review-text">The universe's best eye care. Dr. Bharti is a true gem, and the entire team is amiable and consistently cheerful.</div>
+        </div>
+        <!-- Repeat reviews for continuous scroll effect -->
+        <div class="review-card">
+          <div class="review-author">Bhuwan Chand</div>
+          <div class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <div class="review-date">4 days ago</div>
+          <div class="review-text">Excellent services very nice staff</div>
+        </div>
+        <div class="review-card">
+          <div class="review-author">Madhusudan Singh Dhami</div>
+          <div class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <div class="review-date">2 months ago</div>
+          <div class="review-text">Excellent services and fully satisfied..</div>
+        </div>
+      </div>
+    </div>
+    <button class="appointment-btn">Appointment</button>
+  </div>
+</body>
+</html>

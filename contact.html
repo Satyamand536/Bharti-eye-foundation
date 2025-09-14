@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us - Bharti Eye Foundation</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #fff;
+      color: #20587a;
+    }
+    .contact-container {
+      max-width: 1400px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+    .contact-title {
+      text-align: center;
+      font-size: 2.2rem;
+      font-weight: bold;
+      margin-bottom: 18px;
+      color: #20587a;
+      border-bottom: 1px solid #ddd;
+      padding-bottom: 10px;
+    }
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0;
+      margin-top: 30px;
+      align-items: start;
+    }
+    .contact-image {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: flex-start;
+      padding-top: 10px;
+    }
+    .contact-image img {
+      width: 480px;
+      height: 380px;
+      object-fit: cover;
+      border-radius: 10px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.07);
+      background: #f3f3f3;
+    }
+    .contact-form-section {
+      border-left: 1px solid #eee;
+      padding-left: 40px;
+      padding-top: 10px;
+    }
+    .contact-form-title {
+      text-align: center;
+      font-size: 1.6rem;
+      font-weight: bold;
+      margin-bottom: 18px;
+      color: #20587a;
+    }
+    .contact-form label {
+      display: block;
+      font-size: 1rem;
+      font-weight: bold;
+      margin-bottom: 6px;
+      color: #20587a;
+    }
+    .contact-form input,
+    .contact-form textarea {
+      width: 100%;
+      padding: 10px;
+      margin-bottom: 18px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+      font-size: 1rem;
+      font-family: inherit;
+      background: #fafafa;
+      color: #20587a;
+      box-sizing: border-box;
+    }
+    .contact-form textarea {
+      min-height: 80px;
+      resize: vertical;
+    }
+    .contact-form button {
+      background: #05275a;
+      color: #fff;
+      font-weight: bold;
+      border: none;
+      border-radius: 5px;
+      padding: 10px 32px;
+      font-size: 1rem;
+      cursor: pointer;
+      margin-top: 8px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.07);
+    }
+    @media(max-width: 1000px) {
+      .contact-grid {
+        grid-template-columns: 1fr;
+      }
+      .contact-image img {
+        width: 100%;
+        height: auto;
+        max-width: 400px;
+      }
+      .contact-form-section {
+        border-left: none;
+        padding-left: 0;
+        margin-top: 30px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="contact-container">
+    <div class="contact-title">Contact Us</div>
+    <div class="contact-grid">
+      <div class="contact-image">
+        <img src="Contact.webp" alt="Reception Desk">
+      </div>
+      <div class="contact-form-section">
+        <div class="contact-form-title">Write To Us</div>
+        <form class="contact-form">
+          <label for="name">Full Name</label>
+          <input type="text" id="name" name="name" placeholder="Enter Name" required>
+
+          <label for="email">Email Address</label>
+          <input type="email" id="email" name="email" placeholder="Enter a valid email address" required>
+
+          <label for="phone">Phone Number</label>
+          <input type="text" id="phone" name="phone" placeholder="Enter your phone number" required>
+
+          <label for="message">Your Message</label>
+          <textarea id="message" name="message" placeholder="Type your message here..." required></textarea>
+
+          <button type="submit">Submit</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

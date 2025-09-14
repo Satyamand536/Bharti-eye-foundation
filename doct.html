@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Our Doctors - Bharti Eye Foundation</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f9f9f9;
+      color: #20587a;
+    }
+    .doctors-container {
+      max-width: 1200px;
+      margin: 40px auto;
+      padding: 0 20px;
+      text-align: center;
+    }
+    .doctors-container h2 {
+      font-size: 32px;
+      margin-bottom: 30px;
+      color: #20587a;
+      border-bottom: 1px solid #ddd;
+      padding-bottom: 10px;
+    }
+    .doctors-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 40px 30px;
+      margin-top: 30px;
+    }
+    .doctor-card {
+      background: #fff;
+      border-radius: 10px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.07);
+      padding: 20px 10px 10px 10px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+    .doctor-card img {
+      width: 260px;
+      height: 220px;
+      object-fit: cover;
+      border-radius: 8px;
+      margin-bottom: 18px;
+      background: #f3f3f3;
+    }
+    .doctor-card h3 {
+      margin: 0 0 8px 0;
+      font-size: 22px;
+      color: #20587a;
+      font-weight: bold;
+    }
+    .doctor-card .designation {
+      font-size: 16px;
+      color: #20587a;
+      margin-bottom: 6px;
+    }
+    .doctor-card .speciality {
+      font-size: 15px;
+      color: #20587a;
+      margin-bottom: 0;
+    }
+    @media(max-width: 900px) {
+      .doctors-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .doctor-card img {
+        width: 220px;
+        height: 150px;
+      }
+    }
+    @media(max-width: 600px) {
+      .doctors-grid {
+        grid-template-columns: 1fr;
+      }
+      .doctor-card img {
+        width: 100%;
+        height: auto;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="doctors-container">
+    <h2>Our Doctors</h2>
+    <div class="doctors-grid">
+      <div class="doctor-card">
+        <img src="doc1.webp" alt="Dr. S. Bharti">
+        <h3>Dr. S. Bharti</h3>
+        <div class="designation">Director &amp; Chief Consultant</div>
+        <div class="speciality">Cornea, Cataract &amp; Refractive Surgery</div>
+      </div>
+      <div class="doctor-card">
+        <img src="doc2.webp" alt="Dr. Neha Bharti">
+        <h3>Dr. Neha Bharti</h3>
+        <div class="designation">Consultant</div>
+        <div class="speciality">Vitreo-Retina, ROP &amp; UVEA</div>
+      </div>
+      <div class="doctor-card">
+        <img src="doc3.webp" alt="Dr. Bhupesh Singh">
+        <h3>Dr. Bhupesh Singh</h3>
+        <div class="designation">Senior Consultant</div>
+        <div class="speciality">Cornea, Cataract and Refractive Surgery</div>
+      </div>
+      <div class="doctor-card">
+        <img src="doc4.webp" alt="Dr. XYZ1">
+        <h3>Dr. Dharitri Samantaray</h3>
+        <div class="designation">Senior Consultant</div>
+        <div class="speciality">Vitreo-Retina, ROP & UVEA</div>
+      </div>
+      <div class="doctor-card">
+        <img src="doc5.webp" alt="Dr. XYZ2">
+        <h3>Dr. Bhupesh Singh</h3>
+        <div class="designation"> Senior Consultant</div>
+        <div class="speciality">Cornea, Cataract and Refractive Surgery</div>
+      </div>
+      <div class="doctor-card">
+        <img src="doc6.webp" alt="Dr. XYZ3">
+        <h3>Dr. Archana Mahajan</h3>
+        <div class="designation"> Senior Consultant Consultant</div>
+        <div class="speciality">Pediatric Ophthalmology</div>
+      </div>
+      <div class="doctor-card">
+        <img src="doc7.webp" alt="Dr. XYZ4">
+        <h3>Dr. Sudhir Bhatia</h3>
+        <div class="designation">Consultant</div>
+        <div class="speciality">Oculoplasty</div>
+      </div>
+      <div class="doctor-card">
+        <img src="doc8.webp" alt="Dr. XYZ5">
+        <h3>Dr. Sourabh Sharma</h3>
+        <div class="designation">Consultant</div>
+        <div class="speciality">Glaucoma</div>
+      </div>
+      <div class="doctor-card">
+        <img src="doc9.webp" alt="Dr. XYZ6">
+        <h3>Dr. Saurabh Varshney</h3>
+        <div class="designation">Consultant</div>
+        <div class="speciality">General Ophthalmology</div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

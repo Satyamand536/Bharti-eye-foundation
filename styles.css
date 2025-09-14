@@ -1,0 +1,151 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #fff;
+  color: #333;
+  margin: 0;
+  padding: 0;
+}
+
+/* Top Header */
+/* Top Header */
+.top-header {
+  background: #002a5c;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 8px 20px;
+  font-size: 14px;
+  gap: 20px;
+}
+
+.left-part {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.center-part {
+  flex: 1;
+  text-align: center;
+}
+
+.right-part {
+  flex: 0 0 auto;
+}
+
+.btn-yellow,
+.phone {
+  background: #ffcc00;
+  border: none;
+  padding: 6px 14px;
+  font-weight: bold;
+  cursor: pointer;
+  border-radius: 4px;
+  color: #000;
+}
+
+.phone {
+  display: inline-block;
+}
+
+/* Navbar */
+.navbar {
+  background: #ffeacb;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 10px;
+}
+.navbar ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+.navbar ul li a {
+  text-decoration: none;
+  color: #002a5c;
+  font-weight: bold;
+}
+.logo-left img, .logo-right img {
+  height: 60px;
+}
+
+.features {
+  margin: 20px 0;
+  line-height: 2;
+  font-weight: bold;
+}
+.features i {
+  color: red;
+  margin-right: 10px;
+}
+.hero-buttons {
+  margin-top: 20px;
+}
+.btn-blue {
+  background: #004aad;
+  color: #fff;
+  padding: 10px 20px;
+  margin-right: 10px;
+  text-decoration: none;
+  border-radius: 5px;
+}
+.btn-call {
+  background: #eee;
+  padding: 10px 20px;
+  text-decoration: none;
+  border-radius: 5px;
+}
+
+/* Hero Right */
+.hero-right {
+  flex: 1;
+  position: relative;
+}
+.bg-img {
+  width: 100%;
+  border-radius: 10px;
+}
+.doctor-img {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  width: 280px;
+}
+.round-img {
+  position: absolute;
+  border-radius: 50%;
+  overflow: hidden;
+  border: 5px solid #fff;
+}
+.img1 { top: 20px; right: 100px; width: 100px; height: 100px; }
+.img2 { top: 150px; right: 40px; width: 100px; height: 100px; }
+.img3 { bottom: 50px; right: 120px; width: 100px; height: 100px; }
+.round-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+/* Hero Section */
+.hero {
+  width: 100%;
+  height: 90vh;
+  overflow: hidden;
+}
+
+.hero img {
+  width: 100vw;     /* full viewport width */
+  height: 90vh;     /* fix height */
+  object-fit: fill; /* force stretch */
+  display: block;
+}
+
+
+
